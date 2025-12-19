@@ -14,6 +14,7 @@ public class Snack {
     private Integer stock;
 
     // Getter & Setter
+    // TODO: 这里以后要加小食库存逻辑
     public Integer getId() { return id; }
     public void setId(Integer id) { this.id = id; }
     public String getName() { return name; }
